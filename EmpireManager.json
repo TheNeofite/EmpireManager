@@ -3,7 +3,7 @@
   "Author": "Neofite",
   "Description": "Manage empire operations: stock mannequins and buy items based on AutoRetainer characters",
   "InternalName": "EmpireManager",
-  "AssemblyVersion": "1.2.1.21",
+  "AssemblyVersion": "1.2.2.0",
   "RepoUrl": "https://github.com/Neofite/EmpireManager",
   "ApplicableVersion": "any",
   "DalamudApiLevel": 15,
@@ -11,6 +11,7 @@
   "IsHide": false,
   "IsTestingExclusive": false,
   "Punchline": "Auto-manage empire mannequin operations",
+  "IconUrl": "https://raw.githubusercontent.com/TheNeofite/EmpireManager/main/images/icon.png",
   "LoadPriority": 0,
   "RequiredDependencies": {
     "Dalamud": "15.0.4.3",

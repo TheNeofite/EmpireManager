@@ -9,9 +9,9 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <Authors>Neofite</Authors>
     <Description>Manage empire operations: stock mannequins and buy items based on AutoRetainer characters</Description>
-    <Version>1.2.1.21</Version>
-    <AssemblyVersion>1.2.1.21</AssemblyVersion>
-    <FileVersion>1.2.1.21</FileVersion>
+    <Version>1.2.2.0</Version>
+    <AssemblyVersion>1.2.2.0</AssemblyVersion>
+    <FileVersion>1.2.2.0</FileVersion>
   </PropertyGroup>
 
   <ItemGroup>
